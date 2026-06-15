@@ -10,8 +10,8 @@
 # Debug - Net6.0 | staticwebassets
 /PortafolioWeb/bin/*
 /PortafolioWeb/obj/*
-PortafolioWeb/bin/*
 PortafolioWeb/obj/*
+PortafolioWeb/bin/*
 
 # .vs Directories
 /.vs/PortafolioWeb/*

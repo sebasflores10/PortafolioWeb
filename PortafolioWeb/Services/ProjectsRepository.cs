@@ -16,10 +16,10 @@ namespace PortafolioWeb.Services
             return new List<PortafolioDTO> { new PortafolioDTO
 
                 {
-                    titulo = "Tek Experts",
-                    descripcion = "Technical Support Engineer Lvl2",
+                    titulo = "TeKnowledge",
+                    descripcion = "Technical Support Engineer Lvl3",
                     imagenURL = "/img/tek-experts.png",
-                    link = "https://www.tek-experts.com/"
+                    link = "https://teknowledge.com/"
                 }
             };
         }
