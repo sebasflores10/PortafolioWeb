@@ -18,7 +18,7 @@ Actualmente me encuentro trabajando en tecnologias de aprendizaje en:
 - Docker/Kubernetes/CI-CD
 
 ## Estadistics de GitHub
-- ![GitHub Stats](https://github.com/sebasflores10/PortafolioWeb/graphs/code-frequency)
+- [GitHub Stats](https://github.com/sebasflores10/PortafolioWeb/graphs/code-frequency)
 
 
 ## Comunicacion
