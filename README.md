@@ -5,14 +5,12 @@
 
 ---
 
-## Sobre mi
+## Sobre mí
 
-Cuento con experiencia laboral por 4 años dando soporte tecnico a nivel profesional. Manejo sistemas
-Windows y Linux, protocolos TCP/IP, modelo OSI, protolo HTTP/s, analisis y recoleccion de logs, Azure backup,
-replicacion y atencion al servicio al cliente. 
+Cuento con experiencia laboral por 4 años dando servicio de soporte tecnico a nivel profesional empresarial. Cuento con conocimientos y expreriencia laboral en el manejo sistemas Windows y también Linux. He adquirido facilidad en el uso e identificación en protocolos como TCP/IP, modelo OSI, protolo HTTP/s, análisis y recolección de logs en ambientes laborales (dev/prod), conociemientos en la nube (Azure/AWS), replicación de errores y atención flexible en servicio al cliente y en ambientes de gran complejidad. 
 
 Actualmente me encuentro trabajando en tecnologias de aprendizaje en:
-- C#/.NET/AI
+- C#/.NET/AI (Aspiraciones a la mejor apliación de agentes de IA en el día a día)
 - AWS/Azure
 - Python
 - Docker/Kubernetes/CI-CD
@@ -21,7 +19,7 @@ Actualmente me encuentro trabajando en tecnologias de aprendizaje en:
 - [GitHub Stats](https://github.com/sebasflores10/PortafolioWeb/graphs/code-frequency)
 
 
-## Comunicacion
+## Comunicación
 - LinkedIn: <https://www.linkedin.com/in/sebastián-flores-b284bb240>
 - GitHub: <https://github.com/sebasflores10>
 - Email: sebasflores10@gmail.com
