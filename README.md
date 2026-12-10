@@ -18,8 +18,7 @@ Actualmente me encuentro trabajando en tecnologias de aprendizaje en:
 - Docker/Kubernetes/CI-CD
 
 ## Estadistics de GitHub
-- ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sebasflores10&show_icons=true)
-- ![Top Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=sebasflores10&layout=compact)
+- ![GitHub Stats](https://github.com/sebasflores10/PortafolioWeb/graphs/code-frequency)
 
 
 ## Comunicacion
