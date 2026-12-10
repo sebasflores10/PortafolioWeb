@@ -1,7 +1,6 @@
 # Hola, mi nombre es Sebastian Flores Escalante
 
-> Ingeniero en soporte tecnico Senior (4 años)
-> Graduado en Ingenieria en Sistemas de Computacion (Bachillerato)
+> Ingeniero en soporte técnico Senior en [TeKnowledge](https://teknowledge.com) (4 años) | Bachiller graduado en "Ingeniería en Sistemas de Computación" en la [Universidad Fidélitas](https://ufidelitas.ac.cr)
 
 ---
 
@@ -26,4 +25,4 @@ Actualmente me encuentro trabajando en tecnologias de aprendizaje en:
 
 ### Espero que mis trabajos te hayan resultado de interés.
 
-## Gracias por tu atención en mi portafolio.
+## ¡Gracias por tu atención en mi portafolio!
