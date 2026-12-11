@@ -1,4 +1,4 @@
-# Hola, mi nombre es Sebastian Flores Escalante
+# Hola, mi nombre es Sebastián Flores Escalante
 
 > Ingeniero en soporte técnico Senior en [TeKnowledge](https://teknowledge.com) (4 años) | Bachiller graduado en "Ingeniería en Sistemas de Computación" en la [Universidad Fidélitas](https://ufidelitas.ac.cr)
 
