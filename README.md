@@ -14,7 +14,7 @@ Actualmente me encuentro trabajando en tecnologias de aprendizaje en:
 - Python/Data Science/ML/DL
 - Docker/Kubernetes/CI-CD
 
-## Estadistics de GitHub
+## Estadisticas de GitHub
 - [GitHub Stats](https://github.com/sebasflores10/PortafolioWeb/graphs/code-frequency)
 
 
